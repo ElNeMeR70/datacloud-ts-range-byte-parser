@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-range-byte-parser",
+  "version": "1.0.0",
+  "description": "Parses HTTP `Range: bytes=start-end` headers for partial 206 video/object delivery.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
